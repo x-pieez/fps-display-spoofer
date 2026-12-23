@@ -1,3 +1,5 @@
+(WIP)
+
 # FPS Display Spoofer
 
 A display-only native mod for Horizon. It changes the FPS number shown by both its HUD overlay and Horizon's F3/debug-overlay FPS line, cycling within **13,000–28,000 FPS**. It does not change rendering, frame pacing, benchmarks, game files, networking, or Horizon's real frame counter.
